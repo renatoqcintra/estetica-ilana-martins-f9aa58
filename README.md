@@ -1,2 +1,11 @@
-# estetica-ilana-martins-f9aa58
-Centro de saúde e beleza em  — site oficial
+# Estetica Ilana Martins
+
+Site gerado com dados publicos do Google Maps. Layout: Estética e beleza.
+
+## Estrutura
+
+- `index.html` — pagina do site
+- `vercel.json` — config de URLs limpas (sem `.html`)
+- `assets/` — fotos publicas do Google Maps usadas no site
+
+Qualquer commit na branch `main` dispara um novo deploy na Vercel.
